@@ -1,10 +1,12 @@
+# Features
+Bounding box predict
+
 # How_to_use
      python pattern_match_v5.py
 # Dataset
 
-- For bounding box predict
-- train and test data example
 - train and test data file put in the File folder of dataset
+- train and test data example
 	
 |Image Number |x center (YOLO Format) |y center (YOLO Format) |weight (YOLO Format) |height (YOLO Format) |x center (YOLO Format) |y center (YOLO Format) |weight (YOLO Format) |height (YOLO Format)
 |---                    |---  |---    |---    |---    |---    |---    |---    |---
@@ -16,8 +18,8 @@
 
 # Results
 	
+- Results data file will in the File folder of results
 - Results data example
-- Results data file put in the File folder of results
 	
 |epoch   |val loss |mean iou |iou > 0.1 |iou > 0.3 |iou > 0.5 |train iou > 0.5 |lr 
 |---                    |---  |---    |---    |---    |---    |---    |---    
