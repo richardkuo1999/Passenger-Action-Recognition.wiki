@@ -1,5 +1,3 @@
-# bounding box predict
-
 # How_to_use
 
 # Dataset
