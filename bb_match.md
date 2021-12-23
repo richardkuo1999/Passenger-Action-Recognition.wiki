@@ -1,8 +1,4 @@
-<details open>
-<summary>bb_match</summary>
-
-<details open>
-<summary>Dataset</summary>
+# Dataset
 
 - For bounding box predict
 - train and test data example
@@ -17,12 +13,10 @@
 |2  |0.8131  |0.1921  |0.3746  |0.3829  |0.2507  |0.1368  |0.2751  |0.2724
 </details>
 
-<details open>
-<summary>How_to_use</summary>
-</details>
+# How_to_use
+
 	
-<details open>
-<summary>Results</summary>
+# Results
 	
 - Results data example
 - Results data file put in the File folder of results
@@ -34,7 +28,3 @@
 |2	|0.0031       |0.6036       |0.9990       |0.9859       |0.8289       |0.7852       |0.082743
 |3	|0.0026       |0.6112       |0.9993       |0.9888       |0.8201       |0.7771       |0.0707708
 |4	|0.0024       |0.6390       |0.9993       |0.9911       |0.8628       |0.7988       |0.0571157
-</details>
-	
-	
-</details>
