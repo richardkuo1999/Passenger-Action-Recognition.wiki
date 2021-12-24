@@ -1,5 +1,3 @@
-# Features
-Bounding box predict
 
 # How_to_use
      python pattern_match_v5.py
