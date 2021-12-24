@@ -4,9 +4,11 @@
 # Dataset
 
 - Train and Test data file put in the File folder of dataset
+- x center, y center, weight, height is YOLO Format
+- Data is person in the camera 1 and camera 2 bounding box coordinate（YOLO Format）
 - Train and Test data example
 	
-|Image Number |camera 1 x center (YOLO Format) |camera 1 y center (YOLO Format) |camera 1 weight (YOLO Format) |camera 1 height (YOLO Format) |camera 2 x center (YOLO Format) |camera 2 y center (YOLO Format) |camera 2 weight (YOLO Format) |camera 2 height (YOLO Format)
+|Image Number |camera 1 x center|camera 1 y center|camera 1 weight|camera 1 height|camera 2 x center  |camera 2 y center |camera 2 weight  |camera 2 height 
 |---                    |---  |---    |---    |---    |---    |---    |---    |---
 |0  |0.4983  |0.1089  |0.1934  |0.2164  |0.5142  |0.2112  |0.2892  |0.4178
 |0  |0.8253  |0.2092  |0.3502  |0.4171  |0.3169  |0.1115  |0.1982  |0.2217
