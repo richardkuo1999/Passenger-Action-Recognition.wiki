@@ -21,7 +21,7 @@ bb_match
 - Data is person in the camera 1 and camera 2 bounding box coordinate（YOLO Format）
 - Train and Test data example
 	
-<img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/bb_match/readme_picture/dataset.PNG"></a>
+<img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/bb_match/bb_match_readme_picture/dataset.PNG"></a>
 
 |Image Number |camera 1 x center|camera 1 y center|camera 1 weight|camera 1 height|camera 2 x center  |camera 2 y center |camera 2 weight  |camera 2 height 
 |---                    |---  |---    |---    |---    |---    |---    |---    |---
@@ -35,7 +35,7 @@ bb_match
 	
 - Results data example
 
-<img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/bb_match/readme_picture/Results.PNG"></a>
+<img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/bb_match/bb_match_readme_picture/Results.PNG"></a>
 
 |epoch   |val loss |mean iou |iou > 0.1 |iou > 0.3 |iou > 0.5 |train iou > 0.5 |lr 
 |---                    |---  |---    |---    |---    |---    |---    |---    
