@@ -1,3 +1,4 @@
+Using a multiframe approach to classify movements for temporal movements, we have four categories: sitting, standing up, sitting and standing.
 
 # How_to_use
 1. Ggenerate n_frames files(Generate an n_frame for each 12 frame folder)
