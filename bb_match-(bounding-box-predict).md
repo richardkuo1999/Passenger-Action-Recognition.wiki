@@ -30,11 +30,13 @@ bb_match
 |1  |0.5065  |0.1082  |0.1919  |0.2151  |0.5268  |0.2086  |0.3103  |0.4158
 |1  |0.8038  |0.1964  |0.3931  |0.3914  |0.3230  |0.1368  |0.1675  |0.2724
 |2  |0.8131  |0.1921  |0.3746  |0.3829  |0.2507  |0.1368  |0.2751  |0.2724
-<img src="https://github.com/ultralytics/yolov5/releases/download/v1.0/splash.jpg"></a>
+
 # Results
 	
 - Results data example
-	
+
+<img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/bb_match/readme_picture/Results.PNG"></a>
+
 |epoch   |val loss |mean iou |iou > 0.1 |iou > 0.3 |iou > 0.5 |train iou > 0.5 |lr 
 |---                    |---  |---    |---    |---    |---    |---    |---    
 |0	|0.0036       |0.5855       |0.9990       |0.9852       |0.7490       |0.6150       |0.0979746
