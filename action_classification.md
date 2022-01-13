@@ -1,4 +1,4 @@
-Using a multiframe approach to classify movements for temporal movements, we have four categories: sitting, standing up, sitting and standing.
+Using a multiframe approach to classify movements for temporal movements, we have four categories: sitting, standing up, seated and standed.
 
 # How_to_use
 1. Ggenerate n_frames files(Generate an n_frame for each 12 frame folder)
@@ -14,11 +14,11 @@ python utils/ucf101_json.py
 
 train:
 ```
-     python main4winbus_train.py
+python main4winbus_train.py
 ```
 test:
 ```
-     python main4winbus_test.
+python main4winbus_test.
 ```
 # file path
 
@@ -76,11 +76,13 @@ action_classification
                                         :
                                  └── class n
         ├── results
-               └── train_results_06
-               └── test_results_06
+               └── opts.json
+               └── best.pth
 ```
 # Dataset
 
 
 # Results
-	
+
+Results is json form.
+have 4 class sitting, standing up, seated and standed
