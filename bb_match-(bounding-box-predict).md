@@ -1,9 +1,22 @@
 
 # How_to_use
      python pattern_match_v5.py
+# file path
+```
+bb_match
+├── dataset
+     └── winbus_train.txt         //Train_dataset(camera 1)
+     └── winbus_train_2.txt       //Train_dataset(camera 2)
+     └── winbus_test.txt          //Test_dataset (camera 1)
+     └── winbus_test_2.txt        //Test_dataset (camera 2)
+├── results
+     └── results_train.txt
+     └── results.txt
+├── weight
+     └── best.pth
+```
 # Dataset
 
-- Train and Test data file put in the File folder of dataset
 - x center, y center, weight, height is YOLO Format
 - Data is person in the camera 1 and camera 2 bounding box coordinate（YOLO Format）
 - Train and Test data example
@@ -18,7 +31,6 @@
 
 # Results
 	
-- Results data file will in the File folder of results
 - Results data example
 	
 |epoch   |val loss |mean iou |iou > 0.1 |iou > 0.3 |iou > 0.5 |train iou > 0.5 |lr 
