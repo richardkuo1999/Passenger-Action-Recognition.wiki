@@ -4,16 +4,16 @@ Using camera 1 bounding box information to predict camera 2 bounding box place.
 # file path
 ```
 bb_match
-├── dataset
-     └── winbus_train.txt         //Train_dataset(camera 1)
-     └── winbus_train_2.txt       //Train_dataset(camera 2)
-     └── winbus_test.txt          //Test_dataset (camera 1)
-     └── winbus_test_2.txt        //Test_dataset (camera 2)
-├── results
-     └── results_train.txt
-     └── results.txt
-├── weight
-     └── best.pth
+    ├── dataset
+         └── winbus_train.txt         //Train_dataset(camera 1)
+         └── winbus_train_2.txt       //Train_dataset(camera 2)
+         └── winbus_test.txt          //Test_dataset (camera 1)
+         └── winbus_test_2.txt        //Test_dataset (camera 2)
+    ├── results
+         └── results_train.txt
+         └── results.txt
+    ├── weight
+         └── best.pth
 ```
 # Dataset
 
