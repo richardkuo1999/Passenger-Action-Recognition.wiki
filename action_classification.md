@@ -80,7 +80,9 @@ action_classification
                └── best.pth
 ```
 # Dataset
-
+- Dataset example
+<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00007.jpg">
+<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00015.jpg"></a>
 
 # Results
 
