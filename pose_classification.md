@@ -18,17 +18,47 @@ python test.py
 Train :
 ```
 pose_classification
-        ├── datasets
-                 ├── traindata
-                        ├── winbus-06-2RoHf
-                                 ├── class 1
-                                        ├── Fragment 1
-                                                └── frame_image_1.jpg
-                                                          :
-                                                          :
-                                                └── frame_image_n.jpg
+        └── data
+                 ├── obj.names
+                 ├── obj.data
+                 ├── obj.names
+                        └── actstand2
+                                 ├── frame_image_1.jpg
+                                           :
+                                           :
+                                 ├── frame_image_n.jpg
+        └── weights
+              └── best.pt
+              ├── best.pt
+        └── output
+              ├── result image.jpg
+              ├── class  1 bounding box.txt
+                            :
+                            :
+              ├── class  n bounding box.txt
+```
 ```
 Test :
+```
+pose_classification
+        └── data
+                 ├── obj.names
+                 ├── obj.data
+                 ├── obj.names
+             └── actstand2
+                     ├── frame_image_1.jpg
+                                :
+                                :
+                     ├── frame_image_n.jpg
+        └── weights
+              ├── best.pt
+        └── output
+              ├── result image.jpg
+              ├── class  1 bounding box.txt
+                            :
+                            :
+              ├── class  n bounding box.txt
+```
 
 # Dataset
 - Dataset example 
@@ -40,5 +70,5 @@ Test :
 
 # Results
 
-Results is json form.
+Results is bounding box coordinate(txt) and detect results(jpg).
 have 2 class seated and standed
