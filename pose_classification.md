@@ -41,23 +41,23 @@ pose_classification
 Test :
 ```
 pose_classification
-        └── data
-                 ├── obj.names
-                 ├── obj.data
-                 ├── obj.names
+        ├── data
+                 └── obj.names
+                 └── obj.data
+                 └── obj.names
              └── actstand2
-                     ├── frame_image_1.jpg
+                     └── frame_image_1.jpg
                                 :
                                 :
-                     ├── frame_image_n.jpg
-        └── weights
-              ├── best.pt
+                     └── frame_image_n.jpg
+        ├── weights
+              └── best.pt
         └── output
-              ├── result image.jpg
-              ├── class  1 bounding box.txt
+              └── result image.jpg
+              └── class  1 bounding box.txt
                             :
                             :
-              ├── class  n bounding box.txt
+              └── class  n bounding box.txt
 ```
 
 # Dataset
