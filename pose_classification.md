@@ -28,7 +28,7 @@ pose_classification
                              └──cam1-GH010034-1_labeled_000
                                            ├──image 1.jpg
                                            ├──ground true 1.txt
-                              camera 1              :
+                              camera (1)            :
                                                     :
                                            ├──image n.jpg
                                            └──ground true n.txt
@@ -37,14 +37,13 @@ pose_classification
                              └──cam2-GH010218-1_labeled_000
                                            ├──image 1.jpg
                                            ├──ground true 1.txt
-                              camera 2              :
+                              camera (2)            :
                                                     :
                                            ├──image n.jpg
                                            └──ground true n.txt
         └── weights
               ├── best.pt
               └── best.pt
-```
 ```
 Test :
 ```
