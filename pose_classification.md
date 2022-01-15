@@ -41,7 +41,7 @@ pose_classification
                                                     :
                                            ├──image n.jpg
                                            └──ground true n.txt
-        ├── weights
+        └── weights
               ├── best.pt
               └── best.pt
 ```
