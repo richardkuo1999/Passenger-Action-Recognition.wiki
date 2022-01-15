@@ -18,7 +18,7 @@ python main4winbus_train.py
 ```
 test:
 ```
-python main4winbus_test.
+python main4winbus_test.py
 ```
 # file path
 
