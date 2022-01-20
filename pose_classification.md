@@ -1,4 +1,4 @@
-Using a single-frame approach to classify movements for temporal movements, we have two categories:  seated and standed.
+Using a single-frame approach to classify the action, we have two categories: seated and standed.
 
 # How_to_use
 
