@@ -1,4 +1,4 @@
-Using a multi-frame approach to classify the action for temporal movements, we have four categories: sitting, standing up, seated and standed.
+Combination multi-frame, single-frame and bounding box to classify the action and calculate the number of people.
 
 # How_to_use
 1. Ggenerate n_frames files(Generate an n_frame for each 12 frame folder)
