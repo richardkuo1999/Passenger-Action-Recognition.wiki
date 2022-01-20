@@ -41,9 +41,11 @@ pose_classification
                                                     :
                                            ├──image n.jpg
                                            └──ground true n.txt
-        └── weights
+        ├── weights
               ├── best.pt
               └── best.pt
+        └── cfg
+             └── yolov3-spp-1cls.cfg
 ```
 Test :
 ```
@@ -64,6 +66,8 @@ pose_classification
                             :
                             :
               └── class  n bounding box.txt
+        └── cfg
+             └── yolov3-spp-1cls.cfg
 ```
 
 # Dataset
