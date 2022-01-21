@@ -2,80 +2,60 @@ Combination multi-frame, single-frame and bounding box to classify the action an
 
 # How_to_use
 1. action detection
+
+   Input image size 1280*720
+
+   The detection result is in the 'detres' folder
 ```
 python detect.py
 ```
 2. Rating Accuracy(AP)
 ```
-python utils/ucf101_json.py
+compute_mAP.py
 ```
 
 
 # file path
 
-1. Ggenerate n_frames files
+1. action detection
 ```
-action_classification
-        └── jpg_video_directory
-                 ├── class 1
-                        ├── Fragment 1
-                                 ├── frame_image_1.jpg
-                                          :
-                                          :
-                                 └── frame_image_n.jpg
-                                 :
-                                 :
-                        └── Fragment n
-                        :
-                        :
-                 └── class n
+action_detection
+        ├── data
+              ├── obj.names
+              ├── obj.data
+              ├── test.txt
+              ├── cam1-10-low 
+              └── cam2-10-hf-low
+        ├── cfg
+              └── yolov3-spp-1cls.cfg
+        ├── weights
+              ├── pose_classification weight
+              ├── bb_match weight
+              └── action_classification weight
+        ├── output1
+        ├── output2
+        └── detres
 
 ```
-2.Generate json files
+2.Rating Accuracy
 ```
-action_classification
-        └── annotation_dir_path
-                 ├── classInd.txt
-                 ├── trainlist0{}.txt
-                 ├── testlist0{}.txt
-                 └── ucf101_0{}.json
+action_detection
+        ├── detres
+              ├── sit.txt
+              ├── sitting.txt
+              ├── stand.txt
+              └── standing.txt
+        ├── computeMap
+              ├── cam1-10_frameap
+                       ├── Ground True.xml 1
+                                  :
+                                  :
+                       └── Ground True.xml n
+              ├── cache
+              └── filenames.txt
+
 ```
-3.Training and Test
-```
-action_classification
-        ├── datasets
-                 ├── traindata
-                        └── winbus-06-2RoHf
-                                 ├── class 1
-                                        ├── Fragment 1
-                                                ├── frame_image_1.jpg
-                                                          :
-                                                          :
-                                                └── frame_image_n.jpg
-                                                :
-                                                :
-                                        └── Fragment n
-                                        :
-                                        :
-                                 └── class n
-                 └── testdata
-                        └── winbus-06-2RoHf
-                                 ├── class 1
-                                        ├── Fragment 1
-                                                ├── frame_image_1.jpg
-                                                          :
-                                                          :
-                                                └── frame_image_n.jpg
-                                                :
-                                                :
-                                        └── Fragment n
-                                        :
-                                        :
-                                 └── class n
-        └── results
-               ├── opts.json
-               └── best.pth
-```
+
 # Dataset
 - Dataset of sitting example 
 - Data have 4 class sitting, standing up, seated and standed
