@@ -75,4 +75,5 @@ sit.txt, sitting.txt, stand.txt,standing.txt
 |cam1-10_0220 |0.808982 |317 |280 |659 |718 
 |cam1-10_0221 |0.885666 |321 |282 |660 |719 
 |cam1-10_0222 |0.893215 |314 |282 |660 |719 
+
 <img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/action_detection.PNG"></a>
