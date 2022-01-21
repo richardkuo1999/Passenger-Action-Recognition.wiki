@@ -57,9 +57,9 @@ action_detection
 ```
 
 # Dataset
-- Dataset of sitting example 
+- Dataset example 
 - Data have 4 class sitting, standing up, seated and standed
-- Use YOLOv5 or other object detection model to crop the picture
+
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam1-GH010034 0001.jpg">
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam2-GH010218 0001.jpg">
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam1-GH010034 0008.jpg">
