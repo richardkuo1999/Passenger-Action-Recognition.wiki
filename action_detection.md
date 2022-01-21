@@ -60,24 +60,19 @@ action_detection
 - Dataset of sitting example 
 - Data have 4 class sitting, standing up, seated and standed
 - Use YOLOv5 or other object detection model to crop the picture
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00001.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00002.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00003.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00004.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00005.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00006.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00007.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00008.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00009.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00010.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00011.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00012.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00013.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00014.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00015.jpg">
-<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00016.jpg"></a>
+<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam1-GH010034 0001.jpg">
+<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam2-GH010218 0001.jpg">
+<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam1-GH010034 0008.jpg">
+<img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam2-GH010218 0008.jpg"></a>
 
 # Results
-
-Results is json form.
-have 4 class sitting, standing up, seated and standed
+action_detection Results is
+sit.txt, sitting.txt, stand.txt,standing.txt
+|image name |confidence score|voc xmin|voc ymin|voc xmax|voc ymax
+|---                    |---  |---    |---    |---    |---
+|cam1-10_0211 |0.404509 |206 |0   |573 |260 
+|cam1-10_0219 |0.576619 |309 |281 |660 |719 
+|cam1-10_0220 |0.808982 |317 |280 |659 |718 
+|cam1-10_0221 |0.885666 |321 |282 |660 |719 
+|cam1-10_0222 |0.893215 |314 |282 |660 |719 
+<img width="850" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/action_detection.PNG"></a>
