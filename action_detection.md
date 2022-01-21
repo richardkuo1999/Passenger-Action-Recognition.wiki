@@ -1,25 +1,16 @@
 Combination multi-frame, single-frame and bounding box to classify the action and calculate the number of people.
 
 # How_to_use
-1. Ggenerate n_frames files(Generate an n_frame for each 12 frame folder)
+1. action detection
 ```
-python utils/n_frames_ucf101_hmdb51.py
+python detect.py
 ```
-2. Generate json files(Generate json file for train test TXT)
+2. Rating Accuracy(AP)
 ```
 python utils/ucf101_json.py
 ```
 
-3. Training in Winbus dataset
 
-train:
-```
-python main4winbus_train.py
-```
-test:
-```
-python main4winbus_test.py
-```
 # file path
 
 1. Ggenerate n_frames files
