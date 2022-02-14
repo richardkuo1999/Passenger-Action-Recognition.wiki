@@ -89,6 +89,7 @@ action_classification
 - Dataset of sitting example 
 - Data have 4 class sitting, standing up, seated and standed
 - Use YOLOv5 or other object detection model to crop the picture
+- Downlaod from [here](https://github.com/richardkuo1999/Passenger-Action-Recognition/wiki/action_classification)
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00001.jpg">
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00002.jpg">
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/image_00003.jpg">
