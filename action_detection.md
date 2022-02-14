@@ -59,7 +59,7 @@ action_detection
 # Dataset
 - Dataset example 
 - Data have 4 class sitting, standing up, seated and standed
-- Download from [here](https://github.com/richardkuo1999/Passenger-Action-Recognition/wiki/action_detection)
+-  Using [pose_classification Dataset ](https://github.com/richardkuo1999/Passenger-Action-Recognition/wiki/pose_classification) and [action_classification Dataset](https://github.com/richardkuo1999/Passenger-Action-Recognition/wiki/action_classification).
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam1-GH010034 0001.jpg">
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam2-GH010218 0001.jpg">
 <img width="200" src="https://github.com/richardkuo1999/Passenger-Action-Recognition/blob/main/readme_wiki_picture/cam1-GH010034 0008.jpg">
