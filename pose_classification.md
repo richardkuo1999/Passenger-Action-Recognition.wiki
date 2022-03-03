@@ -1,4 +1,4 @@
-Using a single-frame approach to classify the action, we have two categories: seated and standed.
+Using a single-frame approach to classify the action, we have two categories: sit and stand.
 
 # How_to_use
 
